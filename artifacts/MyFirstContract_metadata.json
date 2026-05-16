@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "myNumber",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"first project/solidity1.sol": "MyFirstContract"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"first project/solidity1.sol": {
+			"keccak256": "0x5104ccd82fa3de866b5cd02a7e179b8978a9b10a5444b0520f275c109034d317",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://fe2e9dea4744250954a9b9792e29c36283557d156c16fee6fbac1dde84b8e27e",
+				"dweb:/ipfs/QmebiAAhCjYGAd46HNWHytRbra7m67RbVnD5V5yQ22S5HS"
+			]
+		}
+	},
+	"version": 1
+}
