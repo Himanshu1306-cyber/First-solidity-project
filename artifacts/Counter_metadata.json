@@ -152,6 +152,45 @@
 			},
 			{
 				"inputs": [],
+				"name": "isOneEther",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "isOneGwei",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "isOneWei",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "minInt",
 				"outputs": [
 					{
@@ -192,6 +231,45 @@
 			{
 				"inputs": [],
 				"name": "num",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "oneEther",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "oneGwei",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "oneWei",
 				"outputs": [
 					{
 						"internalType": "uint256",
@@ -257,11 +335,11 @@
 	},
 	"sources": {
 		"contracts/Mycontract.sol": {
-			"keccak256": "0xad1186eb6a58e7ccc09796429204f9ba907abe75e7c7f99d7ce6bd5ebeff691f",
+			"keccak256": "0x577c2cc52cabb7cf4b6b8eb0ddacb8fdcd15b86d904ea7fa850f75dd64dfe84a",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://b90c3c4188b369a8c14f6b3821a147f55d77c558b760acb9fc5119493e1840b9",
-				"dweb:/ipfs/QmbFVHoQcaqxC2UZxtGaX8CQ4G4Lnk7k11HHm467qbC4Zm"
+				"bzz-raw://31d118a9b2962a1cac0ad193f6cc0b51556839863b306e54f261ff25b58608de",
+				"dweb:/ipfs/QmaihkzFaUx9oJ89dPMByyengu2BUabMgFUKWcsCkeR4Xt"
 			]
 		}
 	},
