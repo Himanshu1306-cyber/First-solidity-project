@@ -106,6 +106,13 @@
 			},
 			{
 				"inputs": [],
+				"name": "forever",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "get",
 				"outputs": [
 					{
@@ -138,6 +145,19 @@
 						"internalType": "string",
 						"name": "",
 						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "i",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
 					}
 				],
 				"stateMutability": "view",
@@ -335,11 +355,11 @@
 	},
 	"sources": {
 		"contracts/Mycontract.sol": {
-			"keccak256": "0x577c2cc52cabb7cf4b6b8eb0ddacb8fdcd15b86d904ea7fa850f75dd64dfe84a",
+			"keccak256": "0xf1c1e09587be817d7cb6214abfd33164a8296bdc09cc84a2920503572d59d48f",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://31d118a9b2962a1cac0ad193f6cc0b51556839863b306e54f261ff25b58608de",
-				"dweb:/ipfs/QmaihkzFaUx9oJ89dPMByyengu2BUabMgFUKWcsCkeR4Xt"
+				"bzz-raw://ff7d40b7223c19e54818e8625843653f4093c9284094b85996c8d3f8566d90ea",
+				"dweb:/ipfs/Qmcci5XTeeNeTHy2gGhPevkV1Y7NB9rhgpZWEPbiuHTAYd"
 			]
 		}
 	},
