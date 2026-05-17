@@ -25,4 +25,24 @@ contract Counter  {
         address sender = msg.sender; // address of the caller
         return (timestamp,sender);
     }
+    address public constant MY_ADDRESS =
+        0x777788889999AaAAbBbbCcccddDdeeeEfFFfCcCc;
+    uint256 public constant MY_UINT = 123;
+    address public immutable myAddr;
+    uint256 public immutable myUint;
+
+    string public companyName= "ola";
+    uint256 public Charge =40;
+    constructor(uint256 deliveryCharge, string memory _name) {
+        companyName = _name;
+        Charge = deliveryCharge;
+        
+    }
+    uint256 data;
+    function set(uint256 _data) public {
+        data=_data;
+    }
+    function getdata()public view returns(uint256){
+        return data;
+    }
 }

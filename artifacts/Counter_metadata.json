@@ -6,6 +6,74 @@
 	"output": {
 		"abi": [
 			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "deliveryCharge",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_name",
+						"type": "string"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "Charge",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "MY_ADDRESS",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "MY_UINT",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "companyName",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
 				"inputs": [],
 				"name": "count",
 				"outputs": [
@@ -51,6 +119,19 @@
 			},
 			{
 				"inputs": [],
+				"name": "getdata",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "him",
 				"outputs": [
 					{
@@ -84,6 +165,32 @@
 			},
 			{
 				"inputs": [],
+				"name": "myAddr",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "myUint",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "num",
 				"outputs": [
 					{
@@ -93,6 +200,19 @@
 					}
 				],
 				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_data",
+						"type": "uint256"
+					}
+				],
+				"name": "set",
+				"outputs": [],
+				"stateMutability": "nonpayable",
 				"type": "function"
 			},
 			{
@@ -137,11 +257,11 @@
 	},
 	"sources": {
 		"contracts/Mycontract.sol": {
-			"keccak256": "0x3f6704a3723a2dee75b6886c79d4aa09c9feae1a948210f653c292f6cf463a80",
+			"keccak256": "0xad1186eb6a58e7ccc09796429204f9ba907abe75e7c7f99d7ce6bd5ebeff691f",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://072fbd77961d246c8642c7e6f216511ce253eb370b8e88eb00b4211b0ef8adbb",
-				"dweb:/ipfs/QmWz67oeWBaVm3RTQjSdEZoteraYhtXELsHoHKeY2rfKTp"
+				"bzz-raw://b90c3c4188b369a8c14f6b3821a147f55d77c558b760acb9fc5119493e1840b9",
+				"dweb:/ipfs/QmbFVHoQcaqxC2UZxtGaX8CQ4G4Lnk7k11HHm467qbC4Zm"
 			]
 		}
 	},
