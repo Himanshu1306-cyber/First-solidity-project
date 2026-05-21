@@ -105,6 +105,25 @@
 				"type": "function"
 			},
 			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					}
+				],
+				"name": "foo",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
 				"inputs": [],
 				"name": "forever",
 				"outputs": [],
@@ -314,6 +333,25 @@
 				"type": "function"
 			},
 			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_x",
+						"type": "uint256"
+					}
+				],
+				"name": "ternary",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
 				"inputs": [],
 				"name": "text",
 				"outputs": [
@@ -355,11 +393,11 @@
 	},
 	"sources": {
 		"contracts/Mycontract.sol": {
-			"keccak256": "0xf1c1e09587be817d7cb6214abfd33164a8296bdc09cc84a2920503572d59d48f",
+			"keccak256": "0xad553feac7e33d32c005f8e690ea75c44cc199a05f11ee4ef595884656eddeaf",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://ff7d40b7223c19e54818e8625843653f4093c9284094b85996c8d3f8566d90ea",
-				"dweb:/ipfs/Qmcci5XTeeNeTHy2gGhPevkV1Y7NB9rhgpZWEPbiuHTAYd"
+				"bzz-raw://15b57b7485e0f027455b992bb0d38bbecbf26593fce003c5b4881d7c88fb019a",
+				"dweb:/ipfs/QmWyPUsXUaX1PMaiERX3XLATGqdXzYxb9ofukzKMqgdRZn"
 			]
 		}
 	},
