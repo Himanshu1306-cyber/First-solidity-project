@@ -1,0 +1,18 @@
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.26;
+contract array{
+ uint256[] public arr;
+ uint256[] public arr2= [3,6,7];
+ uint256[10] public marra;
+
+ function get(uint256 i) public view returns(uint256){
+    return arr[i];
+ }
+ function getArr() public view returns(uint256[] memory){
+    return arr;
+ }
+  function push(uint256 i) public {
+    arr.push(i);
+  }
+}
