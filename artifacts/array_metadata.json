@@ -76,6 +76,19 @@
 				"type": "function"
 			},
 			{
+				"inputs": [],
+				"name": "getLength",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
 				"inputs": [
 					{
 						"internalType": "uint256",
@@ -92,6 +105,13 @@
 					}
 				],
 				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "pop",
+				"outputs": [],
+				"stateMutability": "nonpayable",
 				"type": "function"
 			},
 			{
@@ -136,11 +156,11 @@
 	},
 	"sources": {
 		"first project/solidity2.sol": {
-			"keccak256": "0xf8b51ee8412b9a47cac344480135c9b813c3a037d68aded08bed89eab701ef2a",
+			"keccak256": "0x172d8dcdea3806ed0ecf2d59605643b7fcebb3e868db63803defcb2caf489f03",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://422566d5f195b93cf6280bcf92d754def1016b8bfb2b905b20bd417e764c01db",
-				"dweb:/ipfs/QmVvQLL3g1Vr9QT9sKWX6Rhcm69JueXpVRN9CUBUXiZewh"
+				"bzz-raw://e8603bb16e8770e3772c94ee2a20b6ffe4d8aca909f3bf8bb051bc12a9cefd64",
+				"dweb:/ipfs/QmPt6mFXCKzQDDoRtdRiLCNzLwCeVsuLGZw3j3AJinKHMm"
 			]
 		}
 	},

@@ -15,4 +15,10 @@ contract array{
   function push(uint256 i) public {
     arr.push(i);
   }
+  function pop() public{
+    arr.pop();
+  }
+  function getLength() public view returns (uint256){
+    return arr.length;
+  }
 }
