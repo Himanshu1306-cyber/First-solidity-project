@@ -21,4 +21,7 @@ contract array{
   function getLength() public view returns (uint256){
     return arr.length;
   }
+  function remove(uint256 index) public {
+    delete arr[index];
+  }
 }

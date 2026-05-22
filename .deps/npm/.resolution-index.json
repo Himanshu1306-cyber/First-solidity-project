@@ -18,7 +18,7 @@
   "first project/solidity2.sol": {
     "__sources__": {
       "first project/solidity2.sol": {
-        "content": "// SPDX-License-Identifier: MIT\n\npragma solidity ^0.8.26;\ncontract array{\n uint256[] public arr;\n uint256[] public arr2= [3,6,7];\n uint256[10] public marra;\n\n function get(uint256 i) public view returns(uint256){\n    return arr[i];\n }\n function getArr() public view returns(uint256[] memory){\n    return arr;\n }\n  function push(uint256 i) public {\n    arr.push(i);\n  }\n  function pop() public{\n    arr.pop();\n  }\n  function getLength() public view returns (uint256){\n    return arr.length;\n  }\n}",
+        "content": "// SPDX-License-Identifier: MIT\n\npragma solidity ^0.8.26;\ncontract array{\n uint256[] public arr;\n uint256[] public arr2= [3,6,7];\n uint256[10] public marra;\n\n function get(uint256 i) public view returns(uint256){\n    return arr[i];\n }\n function getArr() public view returns(uint256[] memory){\n    return arr;\n }\n  function push(uint256 i) public {\n    arr.push(i);\n  }\n  function pop() public{\n    arr.pop();\n  }\n  function getLength() public view returns (uint256){\n    return arr.length;\n  }\n  function remove(uint256 index) public {\n    delete arr[index];\n  }\n}",
         "file": "first project/solidity2.sol"
       }
     }

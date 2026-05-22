@@ -126,6 +126,19 @@
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "index",
+						"type": "uint256"
+					}
+				],
+				"name": "remove",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
 			}
 		],
 		"devdoc": {
@@ -156,11 +169,11 @@
 	},
 	"sources": {
 		"first project/solidity2.sol": {
-			"keccak256": "0x172d8dcdea3806ed0ecf2d59605643b7fcebb3e868db63803defcb2caf489f03",
+			"keccak256": "0x3139bebe024f364c647364040b9ec0ed8ff6cb59c119644f2444d36d1ef99d0f",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://e8603bb16e8770e3772c94ee2a20b6ffe4d8aca909f3bf8bb051bc12a9cefd64",
-				"dweb:/ipfs/QmPt6mFXCKzQDDoRtdRiLCNzLwCeVsuLGZw3j3AJinKHMm"
+				"bzz-raw://a74efe7a210ed86fedd0665bd8d497b80869a8e3bfd554f64317fb55850a01ac",
+				"dweb:/ipfs/QmZiuM2wWmtnu31MjaDTmsH3Xu3pFZQurWJz4qGjjGdGPg"
 			]
 		}
 	},
