@@ -144,6 +144,25 @@
 				"type": "function"
 			},
 			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_addr",
+						"type": "address"
+					}
+				],
+				"name": "get",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
 				"inputs": [],
 				"name": "getdata",
 				"outputs": [
@@ -255,6 +274,25 @@
 				"type": "function"
 			},
 			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "myMap",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
 				"inputs": [],
 				"name": "myUint",
 				"outputs": [
@@ -317,6 +355,37 @@
 					}
 				],
 				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_addr",
+						"type": "address"
+					}
+				],
+				"name": "remove",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_addr",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_i",
+						"type": "uint256"
+					}
+				],
+				"name": "set",
+				"outputs": [],
+				"stateMutability": "nonpayable",
 				"type": "function"
 			},
 			{
@@ -393,11 +462,11 @@
 	},
 	"sources": {
 		"contracts/Mycontract.sol": {
-			"keccak256": "0xad553feac7e33d32c005f8e690ea75c44cc199a05f11ee4ef595884656eddeaf",
+			"keccak256": "0x883baabc3f50046b28b8acd2c05db7d5dfa42910ea43163271b02ef7490b9657",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://15b57b7485e0f027455b992bb0d38bbecbf26593fce003c5b4881d7c88fb019a",
-				"dweb:/ipfs/QmWyPUsXUaX1PMaiERX3XLATGqdXzYxb9ofukzKMqgdRZn"
+				"bzz-raw://5a2dfb8e53edeadf9d733c1517b898a38cf9248d00ff30989f76ea961782c0e1",
+				"dweb:/ipfs/Qmb2e5vpX5hH36wxHkMRJwqWN9PkA15bbYitkLjAHbVu9k"
 			]
 		}
 	},
